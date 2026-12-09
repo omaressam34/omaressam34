@@ -6,10 +6,10 @@ I build software products and explore security, with a focus on cloud security, 
 
 ## Selected Work
 
-| Project | Overview |
-| --- | --- |
-| [Morshed](https://morshed.org/) | A mentorship and learning platform I built. [Project overview](https://github.com/omaressam34/building/tree/main/projects/morshed) |
-| [Cloud Security Roadmap Dashboard](https://github.com/omaressam34/cybersecurity-portfolio/tree/main/cloud-security-roadmap-dashboard) | Interactive Arabic roadmap for learning AWS Cloud Security. [Live demo](https://omaressam34.github.io/cybersecurity-portfolio/) |
+| Project | Overview | Focus |
+| --- | --- | --- |
+| [Morshed](https://morshed.org/) | A mentorship and learning platform connecting learners with structured guidance from industry mentors. I built the product and serve as its CEO. [Project overview](https://github.com/omaressam34/building/tree/main/projects/morshed) | Product Engineering |
+| [Cloud Security Roadmap Dashboard](https://github.com/omaressam34/cybersecurity-portfolio/tree/main/cloud-security-roadmap-dashboard) | Interactive Arabic dashboard for organizing an AWS Cloud Security learning path, with progress tracking and local backups. [Live demo](https://omaressam34.github.io/cybersecurity-portfolio/) | AWS · Cloud Security · IAM |
 
 ## Focus Areas
 
