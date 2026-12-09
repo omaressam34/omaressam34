@@ -1,16 +1,20 @@
-## Hi there 👋
+# Omar Esam
 
-<!--
-**omaressam34/omaressam34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product Engineer | Cloud Security & IAM**
 
-Here are some ideas to get you started:
+I build software products and explore security, with a focus on cloud security, identity and access management, and responsible vulnerability research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Work
+
+| Project | Overview |
+| --- | --- |
+| [Morshed](https://morshed.org/) | A mentorship and learning platform I built. [Project overview](https://github.com/omaressam34/building/tree/main/projects/morshed) |
+| [Cloud Security Roadmap Dashboard](https://github.com/omaressam34/cybersecurity-portfolio/tree/main/cloud-security-roadmap-dashboard) | Interactive Arabic roadmap for learning AWS Cloud Security. [Live demo](https://omaressam34.github.io/cybersecurity-portfolio/) |
+
+## Focus Areas
+
+Product Engineering · Cloud Security · IAM · Bug Hunting & Vulnerability Research
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/omar-esam-36768a334/) · [Cybersecurity Portfolio](https://github.com/omaressam34/cybersecurity-portfolio)
