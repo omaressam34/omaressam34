@@ -1,6 +1,6 @@
 # Omar Esam
 
-**Product Engineer | Cloud Security & IAM Engineer**
+**Cloud Security & IAM Engineer | Product Engineer**
 
 I build software products and explore security, with a focus on cloud security, identity and access management, and responsible vulnerability research.
 
@@ -17,4 +17,4 @@ Product Engineering · Cloud Security · IAM · Bug Hunting & Vulnerability Rese
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/omar-esam-36768a334/) · [Cybersecurity Portfolio](https://github.com/omaressam34/cybersecurity-portfolio)
+[LinkedIn](https://www.linkedin.com/in/omar-esam-36768a334/)
