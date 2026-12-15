@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="228" viewBox="0 0 1280 228" role="img">
+<title>Omar Esam — contribution square profile card</title>
+<style>
+@keyframes appear { 0%,8% { opacity:0; transform:translateY(5px) } 18%,82% { opacity:1; transform:translateY(0) } 92%,100% { opacity:0; transform:translateY(-3px) } }
+@keyframes glow { 0%,100% { opacity:.62 } 50% { opacity:1 } }
+.card{fill:#FBF3EC;stroke:#EAD3CC} .txt{fill:#1E0B0C} .muted{fill:#7A5E5A} .sq{fill:#F1E2DD}
+.pop{animation:appear 12s ease-in-out infinite; transform-box:fill-box; transform-origin:center}.glow{animation:glow 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.pop,.glow{animation:none;opacity:1;transform:none}}
+</style><rect class="card" x="1" y="1" width="1278" height="226" rx="18"/>
+<text class="muted" x="30" y="42" font-family="monospace" font-size="14" letter-spacing="2">ABOUT / CURRENTLY</text>
+<path d="M42 70V193" stroke="#F7C6BF" stroke-width="3"/>
+<g class="pop" style="animation-delay:0ms"><rect x="33" y="61" width="18" height="18" rx="4" fill="#F7C6BF"/><text class="muted" x="70" y="77" font-family="monospace" font-size="13">01</text><text class="txt" x="112" y="78" font-family="monospace" font-size="16">building useful software products</text></g><g class="pop" style="animation-delay:180ms"><rect x="33" y="99" width="18" height="18" rx="4" fill="#F08A80"/><text class="muted" x="70" y="115" font-family="monospace" font-size="13">02</text><text class="txt" x="112" y="116" font-family="monospace" font-size="16">learning cloud security and IAM</text></g><g class="pop" style="animation-delay:360ms"><rect x="33" y="137" width="18" height="18" rx="4" fill="#E1141A"/><text class="muted" x="70" y="153" font-family="monospace" font-size="13">03</text><text class="txt" x="112" y="154" font-family="monospace" font-size="16">practicing responsible vulnerability research</text></g><g class="pop" style="animation-delay:540ms"><rect x="33" y="175" width="18" height="18" rx="4" fill="#9A0B10"/><text class="muted" x="70" y="191" font-family="monospace" font-size="13">04</text><text class="txt" x="112" y="192" font-family="monospace" font-size="16">based in Egypt</text></g>
+<text class="muted" x="1240" y="205" text-anchor="end" font-family="monospace" font-size="12">02 / 04</text></svg>

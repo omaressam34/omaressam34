@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="226" viewBox="0 0 630 226" role="img">
+<title>Omar Esam — contribution square profile card</title>
+<style>
+@keyframes appear { 0%,8% { opacity:0; transform:translateY(5px) } 18%,82% { opacity:1; transform:translateY(0) } 92%,100% { opacity:0; transform:translateY(-3px) } }
+@keyframes glow { 0%,100% { opacity:.62 } 50% { opacity:1 } }
+.card{fill:#FBF3EC;stroke:#EAD3CC} .txt{fill:#1E0B0C} .muted{fill:#7A5E5A} .sq{fill:#F1E2DD}
+.pop{animation:appear 12s ease-in-out infinite; transform-box:fill-box; transform-origin:center}.glow{animation:glow 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.pop,.glow{animation:none;opacity:1;transform:none}}
+</style><rect class="card" x="1" y="1" width="628" height="224" rx="18"/><rect x="34" y="34" width="20" height="20" rx="5" fill="#F7C6BF"/><text class="txt" x="70" y="52" font-family="Arial,sans-serif" font-size="23" font-weight="700">AI Course Project</text><text class="muted" x="34" y="91" font-family="Arial,sans-serif" font-size="14">College AI project in active development.</text><text class="muted" x="34" y="112" font-family="Arial,sans-serif" font-size="14"></text><g><rect x="34" y="164" width="172" height="27" rx="7" fill="#F1E2DD"/><text class="muted" x="46" y="182" font-family="monospace" font-size="10">ARTIFICIAL INTELLIGENCE</text></g><g><rect x="216" y="164" width="80" height="27" rx="7" fill="#F1E2DD"/><text class="muted" x="228" y="182" font-family="monospace" font-size="10">C++</text></g><text class="txt" x="34" y="207" font-family="monospace" font-size="12">OPEN PROJECT ↗</text><text class="muted" x="594" y="207" text-anchor="end" font-family="monospace" font-size="12">04 / 04</text></svg>

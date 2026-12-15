@@ -1,0 +1,43 @@
+{
+  "name": "Omar Esam",
+  "shortName": "OMAR",
+  "role": "Cloud Security & IAM Engineer · Product Engineer",
+  "summary": "Building software products and exploring cloud security, identity and access management, and responsible vulnerability research.",
+  "location": "Egypt",
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/omar-esam-36768a334/" },
+    { "label": "GitHub", "url": "https://github.com/omaressam34" },
+    { "label": "Cybersecurity Portfolio", "url": "https://github.com/omaressam34/cybersecurity-portfolio" }
+  ],
+  "focus": ["AWS", "CLOUD SECURITY", "IAM", "PRODUCT ENGINEERING", "BUG HUNTING", "VULNERABILITY RESEARCH"],
+  "projects": [
+    {
+      "name": "Morshed",
+      "description": "Mentorship and learning platform connecting learners with structured guidance. I built the product and serve as its CEO.",
+      "focus": ["PRODUCT ENGINEERING", "EDTECH"],
+      "url": "https://morshed.org/",
+      "detailsUrl": "https://github.com/omaressam34/building/tree/main/projects/morshed"
+    },
+    {
+      "name": "Cloud Security Roadmap",
+      "description": "Interactive Arabic dashboard for an AWS Cloud Security learning path, with progress tracking and local backups.",
+      "focus": ["AWS", "CLOUD SECURITY", "IAM"],
+      "url": "https://omaressam34.github.io/cybersecurity-portfolio/",
+      "detailsUrl": "https://github.com/omaressam34/cybersecurity-portfolio/tree/main/cloud-security-roadmap-dashboard"
+    },
+    {
+      "name": "OS Chat Systems",
+      "description": "C++ desktop project demonstrating multithreaded TCP chat and local shared-memory communication.",
+      "focus": ["C++", "OPERATING SYSTEMS"],
+      "url": "https://github.com/omaressam34/os",
+      "detailsUrl": "https://github.com/omaressam34/os"
+    },
+    {
+      "name": "AI Course Project",
+      "description": "College AI project in active development.",
+      "focus": ["ARTIFICIAL INTELLIGENCE", "C++"],
+      "url": "https://github.com/omaressam34/ai",
+      "detailsUrl": "https://github.com/omaressam34/ai"
+    }
+  ]
+}
