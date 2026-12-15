@@ -6,6 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
+    "avatar": "powershell -NoProfile -ExecutionPolicy Bypass -File profile/build-avatar-grid.ps1",
     "render": "node profile/render.mjs"
   }
 }
