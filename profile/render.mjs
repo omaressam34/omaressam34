@@ -97,7 +97,10 @@ ${aboutRows.map(([n,s],i)=>`<g class="pop" style="animation-delay:${i*180}ms"><r
 function picture(card, alt, width = 100) {
   return `<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${card}-dark.svg">\n  <img src="profile/cards/${card}-light.svg" alt="${escape(alt)}" width="${width}%">\n</picture>`;
 }
-const projectCards = config.projects.map((p,i)=>`<a href="${escape(p.url)}">${picture(`project-${i+1}`, `${p.name}: ${p.description}`, 49)}</a>`).join('\n');
+const projectCells = config.projects.map((p,i)=>`<td width="50%"><a href="${escape(p.url)}">${picture(`project-${i+1}`, `${p.name}: ${p.description}`, 100)}</a></td>`);
+const projectRows = [];
+for (let i = 0; i < projectCells.length; i += 2) projectRows.push(`<tr>${projectCells.slice(i, i + 2).join('')}</tr>`);
+const projectCards = `<table><tbody>${projectRows.join('')}</tbody></table>`;
 const links = config.links.map(x=>`[${x.label}](${x.url})`).join(' · ');
 const readme = `<div align="center">\n\n${picture('header', `${config.name} — ${config.role}`, 100)}\n\n${links}\n\n</div>\n\n${picture('about', 'About Omar: building software, learning cloud security and IAM, responsible vulnerability research, based in Egypt', 100)}\n\n${picture('focus', `Focus areas: ${config.focus.join(', ')}`, 100)}\n\n## Selected Work\n\n${projectCards}\n\n## GitHub Activity\n\n> Live contribution totals and language percentages are not connected yet. This profile intentionally avoids displaying made-up statistics.\n\n## Connect\n\n${links}\n\n---\n\n<sub>Building useful products, learning continuously, and securing systems responsibly.</sub>\n`;
 await writeFile(path.join(root, 'README.md'), readme);
