@@ -21,7 +21,7 @@
 
 ## Selected Work
 
-<table><tbody><tr><td width="50%"><a href="https://morshed.org/"><picture>
+<table border="0" cellpadding="6" cellspacing="0" width="100%"><tbody><tr><td width="50%"><a href="https://morshed.org/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
   <img src="profile/cards/project-1-light.svg" alt="Morshed: Mentorship and learning platform connecting learners with structured guidance. I built the product and serve as its CEO." width="100%">
 </picture></a></td><td width="50%"><a href="https://omaressam34.github.io/cybersecurity-portfolio/"><picture>
@@ -37,7 +37,7 @@
 
 ## GitHub Activity
 
-> Live contribution totals and language percentages are not connected yet. This profile intentionally avoids displaying made-up statistics.
+See GitHub's contribution graph and activity timeline below for live account activity.
 
 ## Connect
 
